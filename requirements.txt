@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-groq
+qdrant-client
+langchain-qdrant
+pypdf
+python-dotenv
+sentence-transformers
+python-multipart
+pydantic-settings
